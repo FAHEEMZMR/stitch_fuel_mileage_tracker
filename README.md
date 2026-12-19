@@ -1,1 +1,1 @@
-# GPT
+# everyday-expense-guardian
