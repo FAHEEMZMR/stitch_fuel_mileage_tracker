@@ -1,1 +1,1 @@
-# everyday-expense-guardian
+# stitch_fuel_mileage_tracker
